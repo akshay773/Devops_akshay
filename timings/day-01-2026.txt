@@ -1,3 +1,4 @@
 30 mins git code
 60 mins ec2 setup
 60 mins english
+start git
